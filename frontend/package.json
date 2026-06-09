@@ -1,0 +1,25 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "naive-ui": "^2.38.1",
+    "vfonts": "^0.0.3"
+  },
+  "devDependencies": {
+    "nuxt": "^3.11.0",
+    "sass": "^1.72.0",
+    "unplugin-auto-import": "^0.17.5",
+    "unplugin-vue-components": "^0.26.0",
+    "@types/node": "^20.11.30",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0"
+  }
+}
